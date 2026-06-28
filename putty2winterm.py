@@ -220,6 +220,7 @@ def build_profile(session: PuttySession) -> dict:
         "guid": profile_guid(session.name),
         "commandline": session.commandline(),
         "hidden": False,
+        "icon": "\ue703",
     }
 
 
